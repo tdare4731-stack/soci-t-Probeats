@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probeats — Produits</title>
+  <link rel="icon" type="image/png" href="../image/probeats-logo.png">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+  <!-- HEADER COMMUN -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Probeats Accueil">
+        <img src="../image/probeats-logo.png" alt="Logo Probeats">
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produit.html" class="active">Produits</a>
+        <a href="commande.html">Commande</a>
+        <a href="apropos.html">À propos</a>
+        <a href="assistance.html">Assistance</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-auth>Connexion</button>
+        <a href="commande.html" class="icon-btn">Panier <span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. CASQUE AUDIO -->
+    <section id="casque" class="full-section product-band">
+      <div class="container-wide">
+        <div class="product-detail-grid">
+          <div class="product-showcase">
+            <img src="../image/casque.png" alt="Casque audio Probeats">
+          </div>
+          <div class="product-info">
+            <span class="badge-pill">Catégorie 01 • Sans fil</span>
+            <h2>Casque audio Probeats</h2>
+            <div class="detail-price">349 €</div>
+            <p class="product-desc">
+              Conçu pour offrir une haute qualité d'écoute et une performance longue durée en mobilité, avec une restitution claire et immersive.
+            </p>
+            <div class="product-actions-row">
+              <button type="button" class="btn btn-primary" onclick="addToCart('casque')">Acheter</button>
+              <a href="commande.html" class="btn btn-outline-light">Voir le panier</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-detail-grid" style="margin-top:3rem;">
+          <div class="product-info">
+            <span class="badge-pill">Ambiance d'écoute</span>
+            <h3>Précision et confort au quotidien</h3>
+            <p class="product-desc">
+              Un maintien pensé pour les longues sessions d'écoute, en déplacement comme au travail.
+            </p>
+          </div>
+          <div class="product-showcase">
+            <img src="../image/ambiance_casque3.png" alt="Ambiance d'écoute casque audio Probeats">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ENCEINTE BLUETOOTH -->
+    <section id="bluetooth" class="full-section product-band">
+      <div class="container-wide">
+        <div class="product-detail-grid">
+          <div class="product-showcase">
+            <img src="../image/enceinte_portable.png" alt="Enceinte Bluetooth Probeats">
+          </div>
+          <div class="product-info">
+            <span class="badge-pill">Catégorie 02 • Mobilité</span>
+            <h2>Enceinte Bluetooth</h2>
+            <div class="detail-price">229 €</div>
+            <p class="product-desc">
+              Une enceinte sans fil réactive et endurante, pensée pour accompagner un public jeune et mobile partout.
+            </p>
+            <div class="product-actions-row">
+              <button type="button" class="btn btn-primary" onclick="addToCart('bluetooth')">Acheter</button>
+              <a href="commande.html" class="btn btn-outline-light">Voir le panier</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-detail-grid" style="margin-top:3rem;">
+          <div class="product-info">
+            <span class="badge-pill">Ambiance d'écoute</span>
+            <h3>Un son puissant où que vous soyez</h3>
+            <p class="product-desc">
+              Format compact, connexion sans fil rapide et autonomie pensée pour durer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ENCEINTE STUDIO -->
+    <section id="studio" class="full-section product-band">
+      <div class="container-wide">
+        <div class="product-detail-grid">
+          <div class="product-showcase">
+            <img src="../image/enceinte_salon.png" alt="Enceinte Studio Probeats">
+          </div>
+          <div class="product-info">
+            <span class="badge-pill">Catégorie 03 • Haute précision</span>
+            <h2>Enceinte Studio</h2>
+            <div class="detail-price">599 €</div>
+            <p class="product-desc">
+              Restitution fidèle et équilibrée validée en laboratoire, idéale pour l'écoute détaillée et la création musicale.
+            </p>
+            <div class="product-actions-row">
+              <button type="button" class="btn btn-primary" onclick="addToCart('studio')">Acheter</button>
+              <a href="commande.html" class="btn btn-outline-light">Voir le panier</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-detail-grid" style="margin-top:3rem;">
+          <div class="product-info">
+            <span class="badge-pill">Ambiance d'écoute</span>
+            <h3>Clarté acoustique de référence</h3>
+            <p class="product-desc">
+              Chaque fréquence est restituée avec netteté pour révéler les moindres nuances de vos morceaux.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER COMMUN -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="../image/probeats-logo.png" alt="Probeats" style="height:2.2rem;margin-bottom:1rem;">
+        <p style="color:var(--color-taupe);">Matériel audio Ultra-Haute-Qualité et immersif.</p>
+        <div class="social-links" aria-label="Réseaux sociaux">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="LinkedIn">IN</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produit.html">Produits</a></li>
+          <li><a href="commande.html">Commande</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="assistance.html">Assistance</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="produit.html#casque">Casque audio</a></li>
+          <li><a href="produit.html#bluetooth">Enceinte Bluetooth</a></li>
+          <li><a href="produit.html#studio">Enceinte studio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="assistance.html">Contact et assistance</a></li>
+          <li><span style="color:var(--color-taupe);">contact@probeats.fr</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Probeats. Tous droits réservés.</span>
+      <span>Mentions légales • CGV</span>
+    </div>
+  </footer>
+
+  <!-- MODALE INSCRIPTION / CONNEXION -->
+  <div id="auth-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="Fermer">×</button>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-auth-mode="login">Connexion</button>
+        <button type="button" class="auth-tab" data-auth-mode="register">Inscription</button>
+      </div>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="login-email">E-mail</label>
+          <input type="email" id="login-email" required>
+        </div>
+        <div class="form-group">
+          <label for="login-pass">Mot de passe</label>
+          <input type="password" id="login-pass" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Se connecter</button>
+      </form>
+      <form id="register-form" style="display:none;">
+        <div class="form-group">
+          <label for="reg-name">Nom</label>
+          <input type="text" id="reg-name" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-email">E-mail</label>
+          <input type="email" id="reg-email" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-pass">Mot de passe</label>
+          <input type="password" id="reg-pass" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">S'inscrire</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="javascript/app.js"></script>
+</body>
+</html>

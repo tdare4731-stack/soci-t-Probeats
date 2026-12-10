@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probeats — Commande</title>
+  <link rel="icon" type="image/png" href="../image/probeats-logo.png">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+  <!-- HEADER COMMUN -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Probeats Accueil">
+        <img src="../image/probeats-logo.png" alt="Logo Probeats">
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produit.html">Produits</a>
+        <a href="commande.html" class="active">Commande</a>
+        <a href="apropos.html">À propos</a>
+        <a href="assistance.html">Assistance</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-auth>Connexion</button>
+        <a href="commande.html" class="icon-btn">Panier <span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="full-section">
+      <div class="container-wide">
+        <div class="section-header">
+          <span>Finaliser votre achat</span>
+          <h1>Votre Commande</h1>
+        </div>
+
+        <div class="checkout-grid">
+          <!-- Informations de livraison et de paiement -->
+          <form id="order-form" class="form-card">
+            <h2 style="font-size:1.5rem;margin-bottom:1.5rem;">Informations de livraison</h2>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ship-firstname">Prénom</label>
+                <input type="text" id="ship-firstname" required placeholder="Camille">
+              </div>
+              <div class="form-group">
+                <label for="ship-lastname">Nom</label>
+                <input type="text" id="ship-lastname" required placeholder="Dupont">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="ship-address">Adresse</label>
+              <input type="text" id="ship-address" required placeholder="12 Rue de la Musique">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="ship-zip">Code postal</label>
+                <input type="text" id="ship-zip" required placeholder="75011">
+              </div>
+              <div class="form-group">
+                <label for="ship-city">Ville</label>
+                <input type="text" id="ship-city" required placeholder="Paris">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="ship-mode">Mode de livraison</label>
+              <select id="ship-mode">
+                <option value="standard">Livraison standard (Offerte)</option>
+                <option value="express">Livraison express 24h (Offerte)</option>
+              </select>
+            </div>
+
+            <h2 style="font-size:1.5rem;margin:2rem 0 1.5rem;">Informations de paiement</h2>
+            <div class="form-group">
+              <label for="pay-name">Titulaire de la carte</label>
+              <input type="text" id="pay-name" required placeholder="CAMILLE DUPONT">
+            </div>
+            <div class="form-group">
+              <label for="pay-card">Numéro de carte</label>
+              <input type="text" id="pay-card" required placeholder="4970 •••• •••• 1234" maxlength="19">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pay-exp">Date d'expiration</label>
+                <input type="text" id="pay-exp" required placeholder="09/29" maxlength="5">
+              </div>
+              <div class="form-group">
+                <label for="pay-cvc">Cryptogramme (CVC)</label>
+                <input type="text" id="pay-cvc" required placeholder="123" maxlength="3">
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;margin-top:1rem;">Valider la commande</button>
+          </form>
+
+          <!-- Récapitulatif de la commande -->
+          <aside class="summary-card">
+            <h2 style="font-size:1.5rem;margin-bottom:1rem;">Récapitulatif de la commande</h2>
+            <div id="checkout-items"></div>
+            <div style="display:flex;justify-content:space-between;padding:1rem 0;border-bottom:1px solid #ddd;">
+              <span>Livraison</span>
+              <strong style="color:var(--color-teal);">Offerte</strong>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:1.25rem 0;font-size:1.4rem;">
+              <strong>Total TTC</strong>
+              <strong id="checkout-total" style="color:var(--color-teal);">0 €</strong>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER COMMUN -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="../image/probeats-logo.png" alt="Probeats" style="height:2.2rem;margin-bottom:1rem;">
+        <p style="color:var(--color-taupe);">Matériel audio Ultra-Haute-Qualité et immersif.</p>
+        <div class="social-links" aria-label="Réseaux sociaux">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="LinkedIn">IN</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produit.html">Produits</a></li>
+          <li><a href="commande.html">Commande</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="assistance.html">Assistance</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="produit.html#casque">Casque audio</a></li>
+          <li><a href="produit.html#bluetooth">Enceinte Bluetooth</a></li>
+          <li><a href="produit.html#studio">Enceinte studio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="assistance.html">Contact et assistance</a></li>
+          <li><span style="color:var(--color-taupe);">contact@probeats.fr</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Probeats. Tous droits réservés.</span>
+      <span>Mentions légales • CGV</span>
+    </div>
+  </footer>
+
+  <!-- MODALE INSCRIPTION / CONNEXION -->
+  <div id="auth-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="Fermer">×</button>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-auth-mode="login">Connexion</button>
+        <button type="button" class="auth-tab" data-auth-mode="register">Inscription</button>
+      </div>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="login-email">E-mail</label>
+          <input type="email" id="login-email" required>
+        </div>
+        <div class="form-group">
+          <label for="login-pass">Mot de passe</label>
+          <input type="password" id="login-pass" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Se connecter</button>
+      </form>
+      <form id="register-form" style="display:none;">
+        <div class="form-group">
+          <label for="reg-name">Nom</label>
+          <input type="text" id="reg-name" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-email">E-mail</label>
+          <input type="email" id="reg-email" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-pass">Mot de passe</label>
+          <input type="password" id="reg-pass" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">S'inscrire</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

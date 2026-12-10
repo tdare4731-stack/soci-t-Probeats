@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Probeats — Assistance</title>
+  <link rel="icon" type="image/png" href="../image/probeats-logo.png">
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+  <!-- HEADER COMMUN -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Probeats Accueil">
+        <img src="../image/probeats-logo.png" alt="Logo Probeats">
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="produit.html">Produits</a>
+        <a href="commande.html">Commande</a>
+        <a href="apropos.html">À propos</a>
+        <a href="assistance.html" class="active">Assistance</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-auth>Connexion</button>
+        <a href="commande.html" class="icon-btn">Panier <span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="full-section">
+      <div class="container-wide">
+        <div class="section-header">
+          <span>Contact et Assistance</span>
+          <h1>Assistance & Services Probeats</h1>
+        </div>
+
+        <!-- 1. LES SERVICES DE L'ENTREPRISE -->
+        <div class="services-grid">
+          <article class="service-box">
+            <h3 style="color:var(--color-cyan);margin-bottom:0.75rem;">Garantie Constructeur</h3>
+            <p>Un accompagnement complet et une garantie couvrant nos équipements audio contre les défauts de fabrication.</p>
+          </article>
+
+          <article class="service-box">
+            <h3 style="color:var(--color-cyan);margin-bottom:0.75rem;">Essai & Retours</h3>
+            <p>Une politique de retour simple et transparente pour tester nos produits en toute sérénité.</p>
+          </article>
+
+          <article class="service-box">
+            <h3 style="color:var(--color-cyan);margin-bottom:0.75rem;">Support Technique</h3>
+            <p>Une assistance dédiée pour vous aider à configurer, appairer et entretenir votre matériel audio.</p>
+          </article>
+        </div>
+
+        <!-- 2. UNE FAQ -->
+        <div style="margin-bottom:4rem;">
+          <h2 style="margin-bottom:1.5rem;">Foire Aux Questions (FAQ)</h2>
+
+          <div class="faq-item open">
+            <button type="button" class="faq-question">
+              <span>Quels sont les trois produits phares de Probeats ?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Probeats propose le casque audio, l'enceinte Bluetooth et l'enceinte studio, conçus pour offrir une haute qualité d'écoute et une performance longue durée.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>À qui s'adressent les produits Probeats ?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Les produits Probeats s'adressent avant tout à une cible jeune et mobile, recherchant des solutions audio sans fil performantes et immersives.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Comment suivre ou finaliser ma commande ?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Vous pouvez consulter le récapitulatif de vos articles et renseigner vos informations de livraison et de paiement directement sur la page Commande.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Comment contacter l'équipe Probeats ?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              Vous pouvez envoyer votre message via le formulaire ci-dessous ou nous écrire directement à contact@probeats.fr.
+            </div>
+          </div>
+        </div>
+
+        <!-- FORMULAIRE DE CONTACT -->
+        <div id="contact-form" class="form-card" style="max-width:48rem;">
+          <h2 style="font-size:1.5rem;margin-bottom:1rem;">Contacter l'assistance</h2>
+          <form onsubmit="event.preventDefault(); showToast('Message envoyé ! Nous vous répondrons rapidement.'); this.reset();">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Nom</label>
+                <input type="text" id="contact-name" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">E-mail</label>
+                <input type="email" id="contact-email" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Sujet</label>
+              <select id="contact-subject">
+                <option>Question sur les produits</option>
+                <option>Commande et livraison</option>
+                <option>Assistance technique</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="contact-msg">Message</label>
+              <textarea id="contact-msg" rows="4" required placeholder="Votre message..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER COMMUN -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="../image/probeats-logo.png" alt="Probeats" style="height:2.2rem;margin-bottom:1rem;">
+        <p style="color:var(--color-taupe);">Matériel audio Ultra-Haute-Qualité et immersif.</p>
+        <div class="social-links" aria-label="Réseaux sociaux">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="LinkedIn">IN</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="produit.html">Produits</a></li>
+          <li><a href="commande.html">Commande</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="assistance.html">Assistance</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="produit.html#casque">Casque audio</a></li>
+          <li><a href="produit.html#bluetooth">Enceinte Bluetooth</a></li>
+          <li><a href="produit.html#studio">Enceinte studio</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="assistance.html">Contact et assistance</a></li>
+          <li><span style="color:var(--color-taupe);">contact@probeats.fr</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Probeats. Tous droits réservés.</span>
+      <span>Mentions légales • CGV</span>
+    </div>
+  </footer>
+
+  <!-- MODALE INSCRIPTION / CONNEXION -->
+  <div id="auth-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" aria-label="Fermer">×</button>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-auth-mode="login">Connexion</button>
+        <button type="button" class="auth-tab" data-auth-mode="register">Inscription</button>
+      </div>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="login-email">E-mail</label>
+          <input type="email" id="login-email" required>
+        </div>
+        <div class="form-group">
+          <label for="login-pass">Mot de passe</label>
+          <input type="password" id="login-pass" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Se connecter</button>
+      </form>
+      <form id="register-form" style="display:none;">
+        <div class="form-group">
+          <label for="reg-name">Nom</label>
+          <input type="text" id="reg-name" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-email">E-mail</label>
+          <input type="email" id="reg-email" required>
+        </div>
+        <div class="form-group">
+          <label for="reg-pass">Mot de passe</label>
+          <input type="password" id="reg-pass" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">S'inscrire</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
